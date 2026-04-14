@@ -1,0 +1,512 @@
+<!-- index.html - Main Entry Point -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>J.I Fashion World | Craftsmanship. Culture. Distinction.</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="crown"><i class="fas fa-crown"></i></span>
+                <div class="logo-text">
+                    <span class="logo-main">J.I</span>
+                    <span class="logo-sub">Fashion World</span>
+                </div>
+            </div>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#story">Our Story</a></li>
+                <li><a href="#collections">Collections</a></li>
+                <li><a href="#bespoke">Bespoke</a></li>
+                <li><a href="#visit">Visit Us</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <button class="icon-btn search-btn"><i class="fas fa-search"></i></button>
+                <button class="icon-btn cart-btn">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-video-container">
+            <div class="hero-bg"></div>
+            <div class="hero-overlay"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-crown"></i>
+                <span>Premier Nigerian Fashion House</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="line">Craftsmanship.</span>
+                <span class="line">Culture.</span>
+                <span class="line">Distinction.</span>
+            </h1>
+            <p class="hero-subtitle">Where traditional artistry meets contemporary elegance in every stitch</p>
+            <div class="hero-cta">
+                <a href="#collections" class="btn btn-primary">Shop New Arrivals</a>
+                <a href="#bespoke" class="btn btn-secondary">Book a Fitting</a>
+            </div>
+        </div>
+        
+        <div class="hero-scroll">
+            <span>Scroll to explore</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Our Story / Workshop Section -->
+    <section class="story-section" id="story">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Inside the Workshop</span>
+                <h2 class="section-title">The Art of Creation</h2>
+                <p class="section-desc">Every garment tells a story of dedication, precision, and cultural pride</p>
+            </div>
+
+            <div class="workshop-grid">
+                <!-- Sewing Station -->
+                <div class="workshop-card large">
+                    <div class="workshop-image">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800" alt="Master tailor at sewing machine">
+                        <div class="workshop-overlay">
+                            <span class="workshop-number">01</span>
+                        </div>
+                    </div>
+                    <div class="workshop-content">
+                        <h3>The Sewing Station</h3>
+                        <p>Our master tailors command both industrial precision and traditional artistry. Using premium Singer and Juki machines alongside hand-stitching techniques, they bring intricate Agbada embroidery and Kaftan detailing to life with unmatched expertise.</p>
+                        <div class="craft-tags">
+                            <span>Industrial Machines</span>
+                            <span>Hand Finishing</span>
+                            <span>Embroidery</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cutting Table -->
+                <div class="workshop-card">
+                    <div class="workshop-image">
+                        <img src="https://images.unsplash.com/photo-1605518216938-7c31b7b14ad0?w=600" alt="Fabric cutting precision">
+                        <div class="workshop-overlay">
+                            <span class="workshop-number">02</span>
+                        </div>
+                    </div>
+                    <div class="workshop-content">
+                        <h3>Precision Cutting</h3>
+                        <p>Master cutters wield large shears with surgical precision, ensuring every pattern piece aligns perfectly with our exacting standards.</p>
+                    </div>
+                </div>
+
+                <!-- Ironing & Finishing -->
+                <div class="workshop-card">
+                    <div class="workshop-image">
+                        <img src="https://images.unsplash.com/photo-1558171813-4c088753af8f?w=600" alt="Professional pressing">
+                        <div class="workshop-overlay">
+                            <span class="workshop-number">03</span>
+                        </div>
+                    </div>
+                    <div class="workshop-content">
+                        <h3>Finishing Touch</h3>
+                        <p>Professional steam pressing ensures every garment leaves our workshop with a crisp, polished finish worthy of royalty.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="story-narrative">
+                <div class="narrative-content">
+                    <blockquote>
+                        "In every thread woven and every seam stitched, the soul of Nigerian craftsmanship lives on. Our workshop is not merely a production space—it is a sanctuary where tradition is preserved and excellence is mandatory."
+                    </blockquote>
+                    <cite>— Master Craftsman, J.I Fashion World</cite>
+                </div>
+                <div class="narrative-stats">
+                    <div class="stat">
+                        <span class="stat-number" data-target="15">0</span>
+                        <span class="stat-label">Years of Excellence</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="50">0</span>
+                        <span class="stat-label">Master Artisans</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="10000">0</span>
+                        <span class="stat-label">Garments Crafted</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collections Section -->
+    <section class="collections-section" id="collections">
+        <div class="container">
+            <div class="section-header light">
+                <span class="section-tag">The Collections</span>
+                <h2 class="section-title">Shop the Look</h2>
+                <p class="section-desc">Discover our curated selection of premium native wear and luxury footwear</p>
+            </div>
+
+            <!-- Collection Tabs -->
+            <div class="collection-tabs">
+                <button class="tab-btn active" data-tab="agbada">Agbada Collection</button>
+                <button class="tab-btn" data-tab="kaftan">Kaftan Classics</button>
+                <button class="tab-btn" data-tab="tunics">Tunics & Shirts</button>
+                <button class="tab-btn" data-tab="footwear">Luxury Footwear</button>
+            </div>
+
+            <!-- Agbada Collection -->
+            <div class="collection-grid active" id="agbada">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=600" alt="Royal Blue Agbada">
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="fas fa-eye"></i></button>
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-shopping-bag"></i></button>
+                        </div>
+                        <span class="product-badge">Bestseller</span>
+                    </div>
+                    <div class="product-info">
+                        <h4>Royal Blue Silk Agbada</h4>
+                        <p class="product-desc">Hand-embroidered with gold thread detailing</p>
+                        <span class="product-price">₦85,000</span>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?w=600" alt="White Traditional Agbada">
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="fas fa-eye"></i></button>
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-shopping-bag"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h4>White Traditional Agbada</h4>
+                        <p class="product-desc">Premium cotton with subtle embroidery</p>
+                        <span class="product-price">₦65,000</span>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1593032465175-481ac7f401a0?w=600" alt="Black Velvet Agbada">
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="fas fa-eye"></i></button>
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-shopping-bag"></i></button>
+                        </div>
+                        <span class="product-badge">New</span>
+                    </div>
+                    <div class="product-info">
+                        <h4>Black Velvet Agbada</h4>
+                        <p class="product-desc">Luxurious velvet with crystal embellishments</p>
+                        <span class="product-price">₦120,000</span>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=600" alt="Emerald Green Agbada">
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="fas fa-eye"></i></button>
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-shopping-bag"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h4>Emerald Green Agbada</h4>
+                        <p class="product-desc">Rich silk blend with traditional patterns</p>
+                        <span class="product-price">₦95,000</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kaftan Collection (Hidden by default) -->
+            <div class="collection-grid" id="kaftan">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?w=600" alt="Classic White Kaftan">
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="fas fa-eye"></i></button>
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-shopping-bag"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h4>Classic White Kaftan</h4>
+                        <p class="product-desc">Breathable linen with mandarin collar</p>
+                        <span class="product-price">₦45,000</span>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1593032465175-481ac7f401a0?w=600" alt="Navy Blue Kaftan">
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="fas fa-eye"></i></button>
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-shopping-bag"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h4>Navy Blue Kaftan</h4>
+                        <p class="product-desc">Premium cotton with side pockets</p>
+                        <span class="product-price">₦55,000</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tunics Collection (Hidden by default) -->
+            <div class="collection-grid" id="tunics">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=600" alt="Embroidered Tunic">
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="fas fa-eye"></i></button>
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-shopping-bag"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h4>Embroidered Tunic</h4>
+                        <p class="product-desc">Contemporary design with traditional motifs</p>
+                        <span class="product-price">₦35,000</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footwear Collection (Hidden by default) -->
+            <div class="collection-grid" id="footwear">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=600" alt="Leather Loafers">
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="fas fa-eye"></i></button>
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-shopping-bag"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h4>Handmade Leather Loafers</h4>
+                        <p class="product-desc">Italian leather with traditional weaving</p>
+                        <span class="product-price">₦75,000</span>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1608256246200-53e635b5b65f?w=600" alt="Traditional Sandals">
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="fas fa-eye"></i></button>
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-shopping-bag"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h4>African Traditional Sandals</h4>
+                        <p class="product-desc">Beaded leather with rubber sole</p>
+                        <span class="product-price">₦25,000</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="collection-cta">
+                <a href="#" class="btn btn-outline">View All Collections</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bespoke Services Section -->
+    <section class="bespoke-section" id="bespoke">
+        <div class="container">
+            <div class="bespoke-grid">
+                <div class="bespoke-content">
+                    <span class="section-tag">Bespoke Services</span>
+                    <h2 class="section-title">Your Vision, Our Craft</h2>
+                    <p class="bespoke-desc">Experience the luxury of custom-made perfection. From initial consultation to final fitting, we guide you through a seamless journey of creating garments that are uniquely yours.</p>
+                    
+                    <div class="process-steps">
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h4>Consultation</h4>
+                                <p>Discuss your vision, select fabrics, and take precise measurements</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h4>Design & Pattern</h4>
+                                <p>Our designers create custom patterns tailored to your specifications</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h4>Crafting</h4>
+                                <p>Master artisans bring your design to life with meticulous attention</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">4</div>
+                            <div class="step-content">
+                                <h4>Fitting & Delivery</h4>
+                                <p>Final adjustments ensure perfect fit before delivery</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bespoke-cta">
+                        <a href="#" class="btn btn-primary">Schedule Consultation</a>
+                        <div class="contact-info">
+                            <i class="fas fa-phone"></i>
+                            <span>+234 803 XXX XXXX</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bespoke-image">
+                    <img src="https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?w=800" alt="Bespoke tailoring">
+                    <div class="experience-badge">
+                        <span class="years">15+</span>
+                        <span class="text">Years of<br>Bespoke Excellence</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visit Us Section -->
+    <section class="visit-section" id="visit">
+        <div class="container">
+            <div class="visit-grid">
+                <div class="visit-info">
+                    <span class="section-tag">Visit Our Showroom</span>
+                    <h2 class="section-title">Experience J.I Fashion World</h2>
+                    <p class="visit-desc">Step into our luxurious retail space where you can explore our collections in person and receive personalized styling consultations.</p>
+                    
+                    <div class="location-details">
+                        <div class="detail">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Address</h4>
+                                <p>123 Fashion Avenue, Victoria Island<br>Lagos, Nigeria</p>
+                            </div>
+                        </div>
+                        <div class="detail">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Opening Hours</h4>
+                                <p>Monday - Saturday: 9:00 AM - 7:00 PM<br>Sunday: 12:00 PM - 5:00 PM</p>
+                            </div>
+                        </div>
+                        <div class="detail">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <h4>Contact</h4>
+                                <p>+234 803 123 4567<br>info@jifashionworld.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="visit-map">
+                    <div class="map-container">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3964.728439599974!2d3.4215!3d6.4281!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNsKwMjUnNDEuMiJOIDPCsDI1JzE3LjQiRQ!5e0!3m2!1sen!2sng!4v1234567890" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="crown"><i class="fas fa-crown"></i></span>
+                        <div class="logo-text">
+                            <span class="logo-main">J.I</span>
+                            <span class="logo-sub">Fashion World</span>
+                        </div>
+                    </div>
+                    <p>Crafting excellence in Nigerian native wear since 2009. Where tradition meets contemporary luxury.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#story">Our Story</a></li>
+                        <li><a href="#collections">Collections</a></li>
+                        <li><a href="#bespoke">Bespoke Services</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Collections</h4>
+                    <ul>
+                        <li><a href="#">Agbada Collection</a></li>
+                        <li><a href="#">Kaftan Classics</a></li>
+                        <li><a href="#">Tunics & Shirts</a></li>
+                        <li><a href="#">Luxury Footwear</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-newsletter">
+                    <h4>Stay Updated</h4>
+                    <p>Subscribe for exclusive offers and new arrivals</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button type="submit"><i class="fas fa-arrow-right"></i></button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 J.I Fashion World. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
